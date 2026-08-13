@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Thiago
 
-<!--
-**Thigs-zT/Thigs-zT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build scalable backend applications and cloud infrastructure, with focus on serverless architectures, automation, and clean database design.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Stack & Tools
+
+**Cloud & Infrastructure**
+`AWS (Lambda, API Gateway, DynamoDB, IAM, CloudWatch)` `AWS SAM` `Serverless`
+
+**Backend & Development**
+`Node.js` `JavaScript` `Python` `REST APIs` `Git`
+
+---
+
+### Featured Projects
+
+* **[aws-serverless-leaderboard](https://github.com/Thigs-zT/aws-serverless-leaderboard)**  
+  A fully serverless, highly scalable REST API built on AWS to manage game leaderboards using Node.js, DynamoDB (Single-Table Design), and AWS SAM (IaC).
